@@ -1,0 +1,5726 @@
+[
+ {
+  "name": "P043",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    31131970.6,
+    23.3
+   ],
+   [
+    "Charging",
+    31132524.0,
+    53.5
+   ],
+   [
+    "Charging",
+    31133940.5,
+    99.5
+   ],
+   [
+    "Charging",
+    31135848.7,
+    125.7
+   ],
+   [
+    "Charging",
+    31137804.6,
+    125.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P043-S",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    31131970.6,
+    23.3
+   ],
+   [
+    "Charging",
+    31132524.0,
+    53.5
+   ],
+   [
+    "Charging",
+    31133940.5,
+    99.5
+   ],
+   [
+    "Charging",
+    31133940.5,
+    125.7
+   ],
+   [
+    "Charging",
+    31133940.5,
+    125.8
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P012",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30184409.9,
+    22.7
+   ],
+   [
+    "Charging",
+    30184937.9,
+    42.8
+   ],
+   [
+    "Charging",
+    30185905.1,
+    82.7
+   ],
+   [
+    "Charging",
+    30187831.8,
+    116.0
+   ],
+   [
+    "Charging",
+    30189639.3,
+    116.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P012-S",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30184409.9,
+    22.7
+   ],
+   [
+    "Charging",
+    30184937.9,
+    42.8
+   ],
+   [
+    "Charging",
+    30185905.1,
+    0
+   ],
+   [
+    "Charging",
+    30187831.8,
+    0
+   ],
+   [
+    "Charging",
+    30189639.3,
+    116.3
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P064",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    23774739.4,
+    22.9
+   ],
+   [
+    "Charging",
+    23775293.3,
+    50.9
+   ],
+   [
+    "Charging",
+    23776621.4,
+    98.8
+   ],
+   [
+    "Charging",
+    23778367.1,
+    117.9
+   ],
+   [
+    "Charging",
+    23780498.6,
+    118.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P064-S",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    23774739.4,
+    22.9
+   ],
+   [
+    "Charging",
+    23775293.3,
+    50.9
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    23780498.6,
+    118.1
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P022",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    31095132.9,
+    19.2
+   ],
+   [
+    "Charging",
+    31095630.9,
+    45.4
+   ],
+   [
+    "Charging",
+    31096684.0,
+    59.4
+   ],
+   [
+    "Charging",
+    31097625.6,
+    59.5
+   ],
+   [
+    "Charging",
+    31098601.1,
+    59.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P022-S",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    31095132.9,
+    19.2
+   ],
+   null,
+   [
+    "Charging",
+    31096684.0,
+    59.4
+   ],
+   [
+    "Charging",
+    31096684.0,
+    0
+   ],
+   [
+    "Charging",
+    31098601.1,
+    59.6
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P052",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21471263.2,
+    15.8
+   ],
+   [
+    "Charging",
+    21471716.0,
+    39.4
+   ],
+   [
+    "Charging",
+    21472766.4,
+    74.3
+   ],
+   [
+    "Charging",
+    21473922.9,
+    74.4
+   ],
+   [
+    "Charging",
+    21475080.6,
+    74.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P052-S",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21471263.2,
+    15.8
+   ],
+   [
+    "Charging",
+    21471716.0,
+    39.4
+   ],
+   [
+    "Paused",
+    21471716.0,
+    0
+   ],
+   [
+    "Charging",
+    21473922.9,
+    74.4
+   ],
+   [
+    "Charging",
+    21475080.6,
+    74.5
+   ]
+  ],
+  "label": 0,
+  "kind": "pause",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P050",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    23623957.2,
+    30.9
+   ],
+   [
+    "Charging",
+    23624652.5,
+    67.0
+   ],
+   [
+    "Charging",
+    23626331.1,
+    126.2
+   ],
+   [
+    "Charging",
+    23628296.2,
+    126.4
+   ],
+   [
+    "Charging",
+    23630546.1,
+    126.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P050-S",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    23623957.2,
+    30.9
+   ],
+   [
+    "Charging",
+    23624652.5,
+    67.0
+   ],
+   [
+    "Charging",
+    23626331.1,
+    0
+   ],
+   [
+    "Charging",
+    23628296.2,
+    126.4
+   ],
+   [
+    "Charging",
+    23630546.1,
+    126.6
+   ]
+  ],
+  "label": 0,
+  "kind": "recovery",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P005",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24449132.0,
+    19.9
+   ],
+   [
+    "Charging",
+    24449638.1,
+    51.0
+   ],
+   [
+    "Charging",
+    24450891.1,
+    74.6
+   ],
+   [
+    "Charging",
+    24452031.9,
+    74.7
+   ],
+   [
+    "Charging",
+    24453394.4,
+    74.2
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P005-S",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24449132.0,
+    19.9
+   ],
+   [
+    "Charging",
+    24449638.1,
+    51.0
+   ],
+   [
+    "Charging",
+    24450891.1,
+    74.6
+   ],
+   null,
+   [
+    "Charging",
+    24453394.4,
+    74.2
+   ]
+  ],
+  "label": 0,
+  "kind": "brief loss",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P059",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    31282370.0,
+    22.9
+   ],
+   [
+    "Charging",
+    31282901.5,
+    43.4
+   ],
+   [
+    "Charging",
+    31283904.4,
+    59.6
+   ],
+   [
+    "Charging",
+    31284848.6,
+    59.7
+   ],
+   [
+    "Charging",
+    31285810.1,
+    59.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P059-S",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    31282370.0,
+    22.9
+   ],
+   null,
+   [
+    "Charging",
+    31283904.4,
+    59.6
+   ],
+   [
+    "Charging",
+    31283904.4,
+    0
+   ],
+   [
+    "Charging",
+    31285810.1,
+    59.7
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P014",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24544887.0,
+    19.4
+   ],
+   [
+    "Charging",
+    24545395.3,
+    47.6
+   ],
+   [
+    "Charging",
+    24546695.9,
+    99.0
+   ],
+   [
+    "Charging",
+    24548525.8,
+    123.0
+   ],
+   [
+    "Charging",
+    24550748.2,
+    123.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P014-S",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24544887.0,
+    19.4
+   ],
+   [
+    "Charging",
+    24545395.3,
+    47.6
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    24550748.2,
+    123.1
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P003",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21299718.9,
+    18.2
+   ],
+   [
+    "Charging",
+    21300175.5,
+    42.0
+   ],
+   [
+    "Charging",
+    21301207.6,
+    74.7
+   ],
+   [
+    "Charging",
+    21302368.4,
+    74.7
+   ],
+   [
+    "Charging",
+    21303716.6,
+    74.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P003-S",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21299718.9,
+    18.2
+   ],
+   [
+    "Charging",
+    21300175.5,
+    42.0
+   ],
+   [
+    "Charging",
+    21301207.6,
+    74.7
+   ],
+   [
+    "Charging",
+    21301207.6,
+    74.7
+   ],
+   [
+    "Charging",
+    21301207.6,
+    74.7
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P008",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30968306.9,
+    22.0
+   ],
+   [
+    "Charging",
+    30968834.0,
+    47.3
+   ],
+   [
+    "Charging",
+    30970177.4,
+    98.7
+   ],
+   [
+    "Charging",
+    30972098.8,
+    127.8
+   ],
+   [
+    "Charging",
+    30974053.1,
+    128.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P008-S",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30968306.9,
+    22.0
+   ],
+   [
+    "Charging",
+    30968834.0,
+    47.3
+   ],
+   [
+    "Charging",
+    30970177.4,
+    0
+   ],
+   [
+    "Charging",
+    30972098.8,
+    0
+   ],
+   [
+    "Charging",
+    30974053.1,
+    128.1
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P045",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21184535.0,
+    22.2
+   ],
+   [
+    "Charging",
+    21185107.2,
+    55.3
+   ],
+   [
+    "Charging",
+    21186558.6,
+    105.3
+   ],
+   [
+    "Charging",
+    21188451.4,
+    123.8
+   ],
+   [
+    "Charging",
+    21190688.1,
+    123.9
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P045-S",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21184535.0,
+    22.2
+   ],
+   [
+    "Charging",
+    21185107.2,
+    55.3
+   ],
+   [
+    "Charging",
+    21186558.6,
+    105.3
+   ],
+   [
+    "Charging",
+    21186558.6,
+    123.8
+   ],
+   [
+    "Charging",
+    21186558.6,
+    123.9
+   ]
+  ],
+  "label": 0,
+  "kind": "recovered freeze",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P021",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24799295.3,
+    22.7
+   ],
+   [
+    "Charging",
+    24799833.1,
+    46.3
+   ],
+   [
+    "Charging",
+    24800988.3,
+    87.7
+   ],
+   [
+    "Charging",
+    24802757.8,
+    132.5
+   ],
+   [
+    "Charging",
+    24804120.5,
+    132.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P021-S",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24799295.3,
+    22.7
+   ],
+   [
+    "Charging",
+    24799833.1,
+    46.3
+   ],
+   [
+    "Charging",
+    24800988.3,
+    87.7
+   ],
+   [
+    "Charging",
+    24802757.8,
+    132.5
+   ],
+   [
+    "Charging",
+    24804120.5,
+    132.7
+   ]
+  ],
+  "label": 1,
+  "kind": "late fault",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P025",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21424144.7,
+    19.4
+   ],
+   [
+    "Charging",
+    21424831.3,
+    63.2
+   ],
+   [
+    "Charging",
+    21426246.5,
+    101.2
+   ],
+   [
+    "Charging",
+    21427515.1,
+    74.6
+   ],
+   [
+    "Charging",
+    21428924.9,
+    74.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P025-S",
+  "charger": "charger6",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    21424144.7,
+    19.4
+   ],
+   [
+    "Charging",
+    21424831.3,
+    63.2
+   ],
+   [
+    "Charging",
+    21426246.5,
+    101.2
+   ],
+   [
+    "Charging",
+    21426246.5,
+    74.6
+   ],
+   [
+    "Charging",
+    21426246.5,
+    74.7
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P049",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30589087.2,
+    19.2
+   ],
+   [
+    "Charging",
+    30589549.3,
+    39.7
+   ],
+   [
+    "Charging",
+    30590565.2,
+    59.5
+   ],
+   [
+    "Charging",
+    30591474.4,
+    59.5
+   ],
+   [
+    "Charging",
+    30592549.6,
+    59.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P049-S",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30589087.2,
+    19.2
+   ],
+   [
+    "Charging",
+    30589549.3,
+    39.7
+   ],
+   [
+    "Charging",
+    30590565.2,
+    0
+   ],
+   [
+    "Charging",
+    30591474.4,
+    0
+   ],
+   [
+    "Charging",
+    30592549.6,
+    59.6
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P028",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30441597.8,
+    22.6
+   ],
+   [
+    "Charging",
+    30442078.9,
+    46.8
+   ],
+   [
+    "Charging",
+    30443324.3,
+    90.9
+   ],
+   [
+    "Charging",
+    30445146.2,
+    131.9
+   ],
+   [
+    "Charging",
+    30447605.0,
+    132.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P028-S",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30441597.8,
+    22.6
+   ],
+   [
+    "Charging",
+    30442078.9,
+    46.8
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    30447605.0,
+    132.3
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P056",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24900050.6,
+    19.3
+   ],
+   [
+    "Charging",
+    24900539.7,
+    42.8
+   ],
+   [
+    "Charging",
+    24901631.3,
+    78.8
+   ],
+   [
+    "Charging",
+    24903229.3,
+    117.8
+   ],
+   [
+    "Charging",
+    24905358.4,
+    118.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P056-S",
+  "charger": "charger7",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    24900050.6,
+    19.3
+   ],
+   null,
+   [
+    "Charging",
+    24901631.3,
+    78.8
+   ],
+   [
+    "Charging",
+    24901631.3,
+    0
+   ],
+   [
+    "Charging",
+    24905358.4,
+    118.0
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P001",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30164419.4,
+    19.6
+   ],
+   [
+    "Charging",
+    30164934.9,
+    51.1
+   ],
+   [
+    "Charging",
+    30166292.9,
+    99.1
+   ],
+   [
+    "Charging",
+    30168229.6,
+    128.9
+   ],
+   [
+    "Charging",
+    30170596.5,
+    129.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P001-S",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30164419.4,
+    19.6
+   ],
+   [
+    "Charging",
+    30164934.9,
+    51.1
+   ],
+   [
+    "Paused",
+    30164934.9,
+    0
+   ],
+   [
+    "Charging",
+    30168229.6,
+    128.9
+   ],
+   [
+    "Charging",
+    30170596.5,
+    129.3
+   ]
+  ],
+  "label": 0,
+  "kind": "pause",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P060",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30693898.1,
+    19.1
+   ],
+   [
+    "Charging",
+    30694393.6,
+    47.6
+   ],
+   [
+    "Charging",
+    30695638.5,
+    91.3
+   ],
+   [
+    "Charging",
+    30697486.9,
+    129.7
+   ],
+   [
+    "Charging",
+    30699832.5,
+    130.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P060-S",
+  "charger": "charger8",
+  "date": "2025-08-27",
+  "split": "test",
+  "readings": [
+   [
+    "Charging",
+    30693898.1,
+    19.1
+   ],
+   [
+    "Charging",
+    30694393.6,
+    47.6
+   ],
+   [
+    "Charging",
+    30695638.5,
+    0
+   ],
+   [
+    "Charging",
+    30697486.9,
+    129.7
+   ],
+   [
+    "Charging",
+    30699832.5,
+    130.1
+   ]
+  ],
+  "label": 0,
+  "kind": "recovery",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P029",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44166065.7,
+    26.8
+   ],
+   [
+    "Charging",
+    44166628.5,
+    46.8
+   ],
+   [
+    "Charging",
+    44167971.2,
+    98.6
+   ],
+   [
+    "Charging",
+    44169713.6,
+    118.1
+   ],
+   [
+    "Charging",
+    44171847.2,
+    118.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P029-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44166065.7,
+    26.8
+   ],
+   [
+    "Charging",
+    44166628.5,
+    46.8
+   ],
+   [
+    "Charging",
+    44167971.2,
+    98.6
+   ],
+   [
+    "Charging",
+    44167971.2,
+    118.1
+   ],
+   [
+    "Charging",
+    44167971.2,
+    118.3
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P055",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27735286.9,
+    19.2
+   ],
+   [
+    "Charging",
+    27735772.5,
+    43.7
+   ],
+   [
+    "Charging",
+    27737011.0,
+    91.0
+   ],
+   [
+    "Charging",
+    27737965.4,
+    59.5
+   ],
+   [
+    "Charging",
+    27738891.9,
+    59.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P055-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27735286.9,
+    19.2
+   ],
+   [
+    "Charging",
+    27735772.5,
+    43.7
+   ],
+   [
+    "Charging",
+    27737011.0,
+    0
+   ],
+   [
+    "Charging",
+    27737965.4,
+    0
+   ],
+   [
+    "Charging",
+    27738891.9,
+    59.6
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P038",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27487440.3,
+    22.5
+   ],
+   [
+    "Charging",
+    27487942.8,
+    42.9
+   ],
+   [
+    "Charging",
+    27489035.9,
+    82.6
+   ],
+   [
+    "Charging",
+    27490720.5,
+    117.8
+   ],
+   [
+    "Charging",
+    27492849.5,
+    118.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P038-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27487440.3,
+    22.5
+   ],
+   [
+    "Charging",
+    27487942.8,
+    42.9
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    27492849.5,
+    118.0
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P027",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44104872.1,
+    26.5
+   ],
+   [
+    "Charging",
+    44105483.1,
+    46.9
+   ],
+   [
+    "Charging",
+    44106647.8,
+    98.6
+   ],
+   [
+    "Charging",
+    44108738.7,
+    119.2
+   ],
+   [
+    "Charging",
+    44110560.6,
+    119.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P027-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44104872.1,
+    26.5
+   ],
+   null,
+   [
+    "Charging",
+    44106647.8,
+    98.6
+   ],
+   [
+    "Charging",
+    44106647.8,
+    0
+   ],
+   [
+    "Charging",
+    44110560.6,
+    119.3
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P047",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44525468.7,
+    23.4
+   ],
+   [
+    "Charging",
+    44525983.8,
+    51.3
+   ],
+   [
+    "Charging",
+    44527191.2,
+    74.4
+   ],
+   [
+    "Charging",
+    44528328.6,
+    74.5
+   ],
+   [
+    "Charging",
+    44529694.5,
+    74.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P047-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44525468.7,
+    23.4
+   ],
+   [
+    "Charging",
+    44525983.8,
+    51.3
+   ],
+   [
+    "Paused",
+    44525983.8,
+    0
+   ],
+   [
+    "Charging",
+    44528328.6,
+    74.5
+   ],
+   [
+    "Charging",
+    44529694.5,
+    74.5
+   ]
+  ],
+  "label": 0,
+  "kind": "pause",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P023",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27362997.5,
+    22.0
+   ],
+   [
+    "Charging",
+    27363517.1,
+    47.6
+   ],
+   [
+    "Charging",
+    27364450.3,
+    59.5
+   ],
+   [
+    "Charging",
+    27365559.0,
+    59.6
+   ],
+   [
+    "Charging",
+    27366519.4,
+    59.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P023-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27362997.5,
+    22.0
+   ],
+   [
+    "Charging",
+    27363517.1,
+    47.6
+   ],
+   [
+    "Charging",
+    27364450.3,
+    0
+   ],
+   [
+    "Charging",
+    27365559.0,
+    59.6
+   ],
+   [
+    "Charging",
+    27366519.4,
+    59.6
+   ]
+  ],
+  "label": 0,
+  "kind": "recovery",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P011",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    43897967.3,
+    19.8
+   ],
+   [
+    "Charging",
+    43898426.1,
+    39.7
+   ],
+   [
+    "Charging",
+    43899429.3,
+    74.7
+   ],
+   [
+    "Charging",
+    43900588.0,
+    74.2
+   ],
+   [
+    "Charging",
+    43901743.7,
+    74.4
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P011-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    43897967.3,
+    19.8
+   ],
+   [
+    "Charging",
+    43898426.1,
+    39.7
+   ],
+   [
+    "Charging",
+    43899429.3,
+    74.7
+   ],
+   null,
+   [
+    "Charging",
+    43901743.7,
+    74.4
+   ]
+  ],
+  "label": 0,
+  "kind": "brief loss",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P062",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44585088.7,
+    18.8
+   ],
+   [
+    "Charging",
+    44585571.1,
+    38.7
+   ],
+   [
+    "Charging",
+    44586535.9,
+    66.7
+   ],
+   [
+    "Charging",
+    44587743.7,
+    74.8
+   ],
+   [
+    "Charging",
+    44588949.6,
+    74.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P062-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44585088.7,
+    18.8
+   ],
+   null,
+   [
+    "Charging",
+    44586535.9,
+    66.7
+   ],
+   [
+    "Charging",
+    44586535.9,
+    0
+   ],
+   [
+    "Charging",
+    44588949.6,
+    74.8
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P033",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44222822.0,
+    23.4
+   ],
+   [
+    "Charging",
+    44223449.8,
+    63.6
+   ],
+   [
+    "Charging",
+    44225030.8,
+    119.2
+   ],
+   [
+    "Charging",
+    44226947.9,
+    126.4
+   ],
+   [
+    "Charging",
+    44229233.2,
+    126.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P033-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44222822.0,
+    23.4
+   ],
+   [
+    "Charging",
+    44223449.8,
+    63.6
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    44229233.2,
+    126.8
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P020",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44047310.0,
+    7.6
+   ],
+   [
+    "Charging",
+    44047616.1,
+    27.4
+   ],
+   [
+    "Charging",
+    44048580.4,
+    79.7
+   ],
+   [
+    "Charging",
+    44050176.1,
+    125.8
+   ],
+   [
+    "Charging",
+    44052483.7,
+    126.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P020-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44047310.0,
+    7.6
+   ],
+   [
+    "Charging",
+    44047616.1,
+    27.4
+   ],
+   [
+    "Charging",
+    44048580.4,
+    79.7
+   ],
+   [
+    "Charging",
+    44048580.4,
+    125.8
+   ],
+   [
+    "Charging",
+    44048580.4,
+    126.0
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P042",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44352003.1,
+    20.9
+   ],
+   [
+    "Charging",
+    44352508.8,
+    43.2
+   ],
+   [
+    "Charging",
+    44353703.4,
+    74.5
+   ],
+   [
+    "Charging",
+    44354863.8,
+    74.7
+   ],
+   [
+    "Charging",
+    44356212.5,
+    74.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P042-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    44352003.1,
+    20.9
+   ],
+   [
+    "Charging",
+    44352508.8,
+    43.2
+   ],
+   [
+    "Charging",
+    44353703.4,
+    0
+   ],
+   [
+    "Charging",
+    44354863.8,
+    0
+   ],
+   [
+    "Charging",
+    44356212.5,
+    74.7
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P046",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27595515.7,
+    23.3
+   ],
+   [
+    "Charging",
+    27596041.9,
+    43.2
+   ],
+   [
+    "Charging",
+    27596904.7,
+    59.4
+   ],
+   [
+    "Charging",
+    27597978.2,
+    59.5
+   ],
+   [
+    "Charging",
+    27598887.1,
+    59.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P046-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27595515.7,
+    23.3
+   ],
+   [
+    "Charging",
+    27596041.9,
+    43.2
+   ],
+   [
+    "Charging",
+    27596904.7,
+    59.4
+   ],
+   [
+    "Charging",
+    27596904.7,
+    59.5
+   ],
+   [
+    "Charging",
+    27596904.7,
+    59.5
+   ]
+  ],
+  "label": 0,
+  "kind": "recovered freeze",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P004",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27258513.9,
+    22.0
+   ],
+   [
+    "Charging",
+    27259027.9,
+    43.3
+   ],
+   [
+    "Charging",
+    27260049.9,
+    59.5
+   ],
+   [
+    "Charging",
+    27260977.7,
+    59.3
+   ],
+   [
+    "Charging",
+    27261899.0,
+    59.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P004-S",
+  "charger": "charger3",
+  "date": "2025-08-27",
+  "split": "validation",
+  "readings": [
+   [
+    "Charging",
+    27258513.9,
+    22.0
+   ],
+   [
+    "Charging",
+    27259027.9,
+    43.3
+   ],
+   [
+    "Charging",
+    27260049.9,
+    59.5
+   ],
+   [
+    "Charging",
+    27260977.7,
+    59.3
+   ],
+   [
+    "Charging",
+    27261899.0,
+    59.3
+   ]
+  ],
+  "label": 1,
+  "kind": "late fault",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P096",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20828718.3,
+    18.4
+   ],
+   [
+    "Charging",
+    20829207.6,
+    42.7
+   ],
+   [
+    "Charging",
+    20830264.5,
+    78.6
+   ],
+   [
+    "Charging",
+    20831813.5,
+    118.8
+   ],
+   [
+    "Charging",
+    20834344.1,
+    141.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P096-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20828718.3,
+    18.4
+   ],
+   [
+    "Charging",
+    20829207.6,
+    42.7
+   ],
+   [
+    "Charging",
+    20830264.5,
+    78.6
+   ],
+   [
+    "Charging",
+    20830264.5,
+    118.8
+   ],
+   [
+    "Charging",
+    20830264.5,
+    141.8
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P030",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    28067826.0,
+    22.6
+   ],
+   [
+    "Charging",
+    28068366.4,
+    43.6
+   ],
+   [
+    "Charging",
+    28069274.2,
+    47.5
+   ],
+   [
+    "Charging",
+    28070011.3,
+    47.3
+   ],
+   [
+    "Charging",
+    28070761.0,
+    47.4
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P030-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    28067826.0,
+    22.6
+   ],
+   [
+    "Charging",
+    28068366.4,
+    43.6
+   ],
+   [
+    "Charging",
+    28069274.2,
+    0
+   ],
+   [
+    "Charging",
+    28070011.3,
+    0
+   ],
+   [
+    "Charging",
+    28070761.0,
+    47.4
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P039",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    23110914.3,
+    19.6
+   ],
+   [
+    "Charging",
+    23111440.6,
+    55.4
+   ],
+   [
+    "Charging",
+    23112806.1,
+    102.2
+   ],
+   [
+    "Charging",
+    23114402.7,
+    102.7
+   ],
+   [
+    "Charging",
+    23116258.1,
+    102.9
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P039-S",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    23110914.3,
+    19.6
+   ],
+   [
+    "Charging",
+    23111440.6,
+    55.4
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    23116258.1,
+    102.9
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P007",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21156812.6,
+    23.1
+   ],
+   [
+    "Charging",
+    21157331.4,
+    51.2
+   ],
+   [
+    "Charging",
+    21158707.8,
+    99.3
+   ],
+   [
+    "Charging",
+    21160506.0,
+    124.1
+   ],
+   [
+    "Charging",
+    21162748.9,
+    124.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P007-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21156812.6,
+    23.1
+   ],
+   null,
+   [
+    "Charging",
+    21158707.8,
+    99.3
+   ],
+   [
+    "Charging",
+    21158707.8,
+    0
+   ],
+   [
+    "Charging",
+    21162748.9,
+    124.3
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P094",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20695439.5,
+    20.4
+   ],
+   [
+    "Charging",
+    20695951.2,
+    47.5
+   ],
+   [
+    "Charging",
+    20697203.4,
+    91.3
+   ],
+   [
+    "Charging",
+    20699017.3,
+    135.2
+   ],
+   [
+    "Charging",
+    20701461.2,
+    135.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P094-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20695439.5,
+    20.4
+   ],
+   [
+    "Charging",
+    20695951.2,
+    47.5
+   ],
+   [
+    "Paused",
+    20695951.2,
+    0
+   ],
+   [
+    "Charging",
+    20699017.3,
+    135.2
+   ],
+   [
+    "Charging",
+    20701461.2,
+    135.5
+   ]
+  ],
+  "label": 0,
+  "kind": "pause",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P026",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22399281.9,
+    22.7
+   ],
+   [
+    "Charging",
+    22399764.0,
+    42.8
+   ],
+   [
+    "Charging",
+    22401005.5,
+    90.7
+   ],
+   [
+    "Charging",
+    22402650.5,
+    106.4
+   ],
+   [
+    "Charging",
+    22404321.1,
+    108.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P026-S",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22399281.9,
+    22.7
+   ],
+   [
+    "Charging",
+    22399764.0,
+    42.8
+   ],
+   [
+    "Charging",
+    22401005.5,
+    0
+   ],
+   [
+    "Charging",
+    22402650.5,
+    106.4
+   ],
+   [
+    "Charging",
+    22404321.1,
+    108.0
+   ]
+  ],
+  "label": 0,
+  "kind": "recovery",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P044",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21406613.2,
+    23.0
+   ],
+   [
+    "Charging",
+    21407153.7,
+    43.1
+   ],
+   [
+    "Charging",
+    21408236.8,
+    82.8
+   ],
+   [
+    "Charging",
+    21409965.7,
+    129.9
+   ],
+   [
+    "Charging",
+    21411990.2,
+    130.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P044-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21406613.2,
+    23.0
+   ],
+   [
+    "Charging",
+    21407153.7,
+    43.1
+   ],
+   [
+    "Charging",
+    21408236.8,
+    82.8
+   ],
+   null,
+   [
+    "Charging",
+    21411990.2,
+    130.3
+   ]
+  ],
+  "label": 0,
+  "kind": "brief loss",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P088",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20137492.0,
+    22.7
+   ],
+   [
+    "Charging",
+    20138003.2,
+    47.5
+   ],
+   [
+    "Charging",
+    20139250.7,
+    91.3
+   ],
+   [
+    "Charging",
+    20141153.2,
+    135.2
+   ],
+   [
+    "Charging",
+    20143258.1,
+    135.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P088-S",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20137492.0,
+    22.7
+   ],
+   null,
+   [
+    "Charging",
+    20139250.7,
+    91.3
+   ],
+   [
+    "Charging",
+    20139250.7,
+    0
+   ],
+   [
+    "Charging",
+    20143258.1,
+    135.5
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P058",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22530003.5,
+    18.8
+   ],
+   [
+    "Charging",
+    22530488.3,
+    42.8
+   ],
+   [
+    "Charging",
+    22531593.6,
+    82.7
+   ],
+   [
+    "Charging",
+    22533209.9,
+    107.5
+   ],
+   [
+    "Charging",
+    22534912.1,
+    107.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P058-S",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22530003.5,
+    18.8
+   ],
+   [
+    "Charging",
+    22530488.3,
+    42.8
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    22534912.1,
+    107.6
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P099",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21031245.5,
+    22.9
+   ],
+   [
+    "Charging",
+    21031769.0,
+    47.2
+   ],
+   [
+    "Charging",
+    21033072.3,
+    96.2
+   ],
+   [
+    "Charging",
+    21034867.4,
+    125.0
+   ],
+   [
+    "Charging",
+    21037125.7,
+    125.2
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P099-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21031245.5,
+    22.9
+   ],
+   [
+    "Charging",
+    21031769.0,
+    47.2
+   ],
+   [
+    "Charging",
+    21033072.3,
+    96.2
+   ],
+   [
+    "Charging",
+    21033072.3,
+    125.0
+   ],
+   [
+    "Charging",
+    21033072.3,
+    125.2
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P080",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26795398.2,
+    26.6
+   ],
+   [
+    "Charging",
+    26795962.7,
+    46.8
+   ],
+   [
+    "Charging",
+    26797203.7,
+    94.6
+   ],
+   [
+    "Charging",
+    26798994.7,
+    118.0
+   ],
+   [
+    "Charging",
+    26800832.7,
+    118.2
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P080-S",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26795398.2,
+    26.6
+   ],
+   [
+    "Charging",
+    26795962.7,
+    46.8
+   ],
+   [
+    "Charging",
+    26797203.7,
+    0
+   ],
+   [
+    "Charging",
+    26798994.7,
+    0
+   ],
+   [
+    "Charging",
+    26800832.7,
+    118.2
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P095",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20765922.5,
+    21.7
+   ],
+   [
+    "Charging",
+    20766415.8,
+    42.4
+   ],
+   [
+    "Charging",
+    20767459.6,
+    78.6
+   ],
+   [
+    "Charging",
+    20769089.4,
+    126.5
+   ],
+   [
+    "Charging",
+    20771401.7,
+    141.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P095-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20765922.5,
+    21.7
+   ],
+   [
+    "Charging",
+    20766415.8,
+    42.4
+   ],
+   [
+    "Charging",
+    20767459.6,
+    78.6
+   ],
+   [
+    "Charging",
+    20767459.6,
+    126.5
+   ],
+   [
+    "Charging",
+    20767459.6,
+    141.6
+   ]
+  ],
+  "label": 0,
+  "kind": "recovered freeze",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P032",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    28075028.4,
+    27.2
+   ],
+   [
+    "Charging",
+    28075724.5,
+    63.2
+   ],
+   [
+    "Charging",
+    28077118.1,
+    112.9
+   ],
+   [
+    "Charging",
+    28079446.7,
+    128.8
+   ],
+   [
+    "Charging",
+    28081452.7,
+    129.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P032-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    28075028.4,
+    27.2
+   ],
+   [
+    "Charging",
+    28075724.5,
+    63.2
+   ],
+   [
+    "Charging",
+    28077118.1,
+    112.9
+   ],
+   [
+    "Charging",
+    28079446.7,
+    128.8
+   ],
+   [
+    "Charging",
+    28081452.7,
+    129.1
+   ]
+  ],
+  "label": 1,
+  "kind": "late fault",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P104",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27720711.6,
+    21.0
+   ],
+   [
+    "Charging",
+    27721300.9,
+    55.6
+   ],
+   [
+    "Charging",
+    27722521.6,
+    75.8
+   ],
+   [
+    "Charging",
+    27723767.3,
+    76.1
+   ],
+   [
+    "Charging",
+    27724693.3,
+    49.9
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P104-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27720711.6,
+    21.0
+   ],
+   [
+    "Charging",
+    27721300.9,
+    55.6
+   ],
+   [
+    "Charging",
+    27722521.6,
+    75.8
+   ],
+   [
+    "Charging",
+    27722521.6,
+    76.1
+   ],
+   [
+    "Charging",
+    27722521.6,
+    49.9
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P079",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19659788.2,
+    18.9
+   ],
+   [
+    "Charging",
+    19660237.2,
+    38.9
+   ],
+   [
+    "Charging",
+    19661193.6,
+    59.8
+   ],
+   [
+    "Charging",
+    19662107.4,
+    59.8
+   ],
+   [
+    "Charging",
+    19663204.1,
+    59.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P079-S",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19659788.2,
+    18.9
+   ],
+   [
+    "Charging",
+    19660237.2,
+    38.9
+   ],
+   [
+    "Charging",
+    19661193.6,
+    0
+   ],
+   [
+    "Charging",
+    19662107.4,
+    0
+   ],
+   [
+    "Charging",
+    19663204.1,
+    59.8
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P076",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19654455.7,
+    23.0
+   ],
+   [
+    "Charging",
+    19654993.4,
+    43.7
+   ],
+   [
+    "Charging",
+    19655845.7,
+    59.3
+   ],
+   [
+    "Charging",
+    19656950.2,
+    59.4
+   ],
+   [
+    "Charging",
+    19657907.1,
+    59.4
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P076-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19654455.7,
+    23.0
+   ],
+   [
+    "Charging",
+    19654993.4,
+    43.7
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    19657907.1,
+    59.4
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P071",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26153161.7,
+    24.4
+   ],
+   [
+    "Charging",
+    26153920.8,
+    71.4
+   ],
+   [
+    "Charging",
+    26155702.2,
+    122.4
+   ],
+   [
+    "Charging",
+    26157607.7,
+    122.6
+   ],
+   [
+    "Charging",
+    26159822.7,
+    122.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P071-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26153161.7,
+    24.4
+   ],
+   null,
+   [
+    "Charging",
+    26155702.2,
+    122.4
+   ],
+   [
+    "Charging",
+    26155702.2,
+    0
+   ],
+   [
+    "Charging",
+    26159822.7,
+    122.8
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P083",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27079049.6,
+    118.7
+   ],
+   [
+    "Charging",
+    27080934.3,
+    119.2
+   ],
+   [
+    "Charging",
+    27082889.9,
+    119.4
+   ],
+   [
+    "Charging",
+    27085080.5,
+    119.6
+   ],
+   [
+    "Charging",
+    27087007.2,
+    119.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P083-S",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27079049.6,
+    118.7
+   ],
+   [
+    "Charging",
+    27080934.3,
+    119.2
+   ],
+   [
+    "Paused",
+    27080934.3,
+    0
+   ],
+   [
+    "Charging",
+    27085080.5,
+    119.6
+   ],
+   [
+    "Charging",
+    27087007.2,
+    119.6
+   ]
+  ],
+  "label": 0,
+  "kind": "pause",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P092",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20562233.4,
+    23.2
+   ],
+   [
+    "Charging",
+    20562773.5,
+    43.3
+   ],
+   [
+    "Charging",
+    20563874.2,
+    91.1
+   ],
+   [
+    "Charging",
+    20565704.3,
+    134.2
+   ],
+   [
+    "Charging",
+    20568130.7,
+    134.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P092-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20562233.4,
+    23.2
+   ],
+   [
+    "Charging",
+    20562773.5,
+    43.3
+   ],
+   [
+    "Charging",
+    20563874.2,
+    0
+   ],
+   [
+    "Charging",
+    20565704.3,
+    134.2
+   ],
+   [
+    "Charging",
+    20568130.7,
+    134.5
+   ]
+  ],
+  "label": 0,
+  "kind": "recovery",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P061",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    28096688.9,
+    22.8
+   ],
+   [
+    "Charging",
+    28097196.2,
+    51.3
+   ],
+   [
+    "Charging",
+    28098588.0,
+    103.2
+   ],
+   [
+    "Charging",
+    28100609.1,
+    138.7
+   ],
+   [
+    "Charging",
+    28103115.8,
+    139.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P061-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    28096688.9,
+    22.8
+   ],
+   [
+    "Charging",
+    28097196.2,
+    51.3
+   ],
+   [
+    "Charging",
+    28098588.0,
+    103.2
+   ],
+   null,
+   [
+    "Charging",
+    28103115.8,
+    139.0
+   ]
+  ],
+  "label": 0,
+  "kind": "brief loss",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P069",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19348064.9,
+    24.4
+   ],
+   [
+    "Charging",
+    19348638.5,
+    50.6
+   ],
+   [
+    "Charging",
+    19349725.9,
+    59.5
+   ],
+   [
+    "Charging",
+    19350883.1,
+    91.6
+   ],
+   [
+    "Charging",
+    19352648.6,
+    127.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P069-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19348064.9,
+    24.4
+   ],
+   null,
+   [
+    "Charging",
+    19349725.9,
+    59.5
+   ],
+   [
+    "Charging",
+    19349725.9,
+    0
+   ],
+   [
+    "Charging",
+    19352648.6,
+    127.1
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P015",
+  "charger": "charger10",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    11955752.6,
+    19.5
+   ],
+   [
+    "Charging",
+    11956246.9,
+    46.8
+   ],
+   [
+    "Charging",
+    11957399.0,
+    74.0
+   ],
+   [
+    "Charging",
+    11958551.3,
+    74.1
+   ],
+   [
+    "Charging",
+    11959890.1,
+    74.2
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P015-S",
+  "charger": "charger10",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    11955752.6,
+    19.5
+   ],
+   [
+    "Charging",
+    11956246.9,
+    46.8
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    11959890.1,
+    74.2
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P066",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19334265.1,
+    23.1
+   ],
+   [
+    "Charging",
+    19334799.3,
+    47.5
+   ],
+   [
+    "Charging",
+    19336123.7,
+    94.9
+   ],
+   [
+    "Charging",
+    19337960.9,
+    125.8
+   ],
+   [
+    "Charging",
+    19339919.9,
+    126.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P066-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19334265.1,
+    23.1
+   ],
+   [
+    "Charging",
+    19334799.3,
+    47.5
+   ],
+   [
+    "Charging",
+    19336123.7,
+    94.9
+   ],
+   [
+    "Charging",
+    19336123.7,
+    125.8
+   ],
+   [
+    "Charging",
+    19336123.7,
+    126.0
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P063",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22550504.3,
+    22.6
+   ],
+   [
+    "Charging",
+    22551007.0,
+    42.8
+   ],
+   [
+    "Charging",
+    22552293.5,
+    98.0
+   ],
+   [
+    "Charging",
+    22553951.4,
+    108.0
+   ],
+   [
+    "Charging",
+    22555631.9,
+    108.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P063-S",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22550504.3,
+    22.6
+   ],
+   [
+    "Charging",
+    22551007.0,
+    42.8
+   ],
+   [
+    "Charging",
+    22552293.5,
+    0
+   ],
+   [
+    "Charging",
+    22553951.4,
+    0
+   ],
+   [
+    "Charging",
+    22555631.9,
+    108.1
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P102",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21147841.2,
+    19.6
+   ],
+   [
+    "Charging",
+    21148330.7,
+    43.2
+   ],
+   [
+    "Charging",
+    21149304.3,
+    79.3
+   ],
+   [
+    "Charging",
+    21151012.7,
+    124.3
+   ],
+   [
+    "Charging",
+    21153258.5,
+    124.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P102-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21147841.2,
+    19.6
+   ],
+   [
+    "Charging",
+    21148330.7,
+    43.2
+   ],
+   [
+    "Charging",
+    21149304.3,
+    79.3
+   ],
+   [
+    "Charging",
+    21149304.3,
+    124.3
+   ],
+   [
+    "Charging",
+    21149304.3,
+    124.5
+   ]
+  ],
+  "label": 0,
+  "kind": "recovered freeze",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P072",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19513581.3,
+    23.5
+   ],
+   [
+    "Charging",
+    19514128.3,
+    51.4
+   ],
+   [
+    "Charging",
+    19515530.3,
+    100.6
+   ],
+   [
+    "Charging",
+    19517410.8,
+    126.0
+   ],
+   [
+    "Charging",
+    19519687.6,
+    126.2
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P072-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19513581.3,
+    23.5
+   ],
+   [
+    "Charging",
+    19514128.3,
+    51.4
+   ],
+   [
+    "Charging",
+    19515530.3,
+    100.6
+   ],
+   [
+    "Charging",
+    19517410.8,
+    126.0
+   ],
+   [
+    "Charging",
+    19519687.6,
+    126.2
+   ]
+  ],
+  "label": 1,
+  "kind": "late fault",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P084",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27224678.9,
+    26.4
+   ],
+   [
+    "Charging",
+    27225223.6,
+    46.7
+   ],
+   [
+    "Charging",
+    27226465.4,
+    94.4
+   ],
+   [
+    "Charging",
+    27228213.9,
+    118.1
+   ],
+   [
+    "Charging",
+    27230347.8,
+    118.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P084-S",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27224678.9,
+    26.4
+   ],
+   [
+    "Charging",
+    27225223.6,
+    46.7
+   ],
+   [
+    "Charging",
+    27226465.4,
+    94.4
+   ],
+   [
+    "Charging",
+    27226465.4,
+    118.1
+   ],
+   [
+    "Charging",
+    27226465.4,
+    118.3
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P081",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19733423.2,
+    19.3
+   ],
+   [
+    "Charging",
+    19733874.1,
+    39.1
+   ],
+   [
+    "Charging",
+    19734918.5,
+    81.2
+   ],
+   [
+    "Charging",
+    19736569.6,
+    121.7
+   ],
+   [
+    "Charging",
+    19738654.2,
+    137.4
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P081-S",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19733423.2,
+    19.3
+   ],
+   [
+    "Charging",
+    19733874.1,
+    39.1
+   ],
+   [
+    "Charging",
+    19734918.5,
+    0
+   ],
+   [
+    "Charging",
+    19736569.6,
+    0
+   ],
+   [
+    "Charging",
+    19738654.2,
+    137.4
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P086",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27394250.4,
+    18.8
+   ],
+   [
+    "Charging",
+    27394707.6,
+    38.9
+   ],
+   [
+    "Charging",
+    27395737.5,
+    74.8
+   ],
+   [
+    "Charging",
+    27396901.3,
+    74.9
+   ],
+   [
+    "Charging",
+    27398064.8,
+    74.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P086-S",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27394250.4,
+    18.8
+   ],
+   [
+    "Charging",
+    27394707.6,
+    38.9
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    27398064.8,
+    74.7
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P090",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20361977.5,
+    19.8
+   ],
+   [
+    "Charging",
+    20362469.8,
+    47.3
+   ],
+   [
+    "Charging",
+    20363720.3,
+    91.3
+   ],
+   [
+    "Charging",
+    20365476.2,
+    125.2
+   ],
+   [
+    "Charging",
+    20367738.0,
+    125.4
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P090-S",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20361977.5,
+    19.8
+   ],
+   null,
+   [
+    "Charging",
+    20363720.3,
+    91.3
+   ],
+   [
+    "Charging",
+    20363720.3,
+    0
+   ],
+   [
+    "Charging",
+    20367738.0,
+    125.4
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P068",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    25982697.8,
+    22.6
+   ],
+   [
+    "Charging",
+    25983219.2,
+    42.7
+   ],
+   [
+    "Charging",
+    25984106.1,
+    70.6
+   ],
+   [
+    "Charging",
+    25985447.9,
+    74.7
+   ],
+   [
+    "Charging",
+    25986610.6,
+    74.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P068-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    25982697.8,
+    22.6
+   ],
+   [
+    "Charging",
+    25983219.2,
+    42.7
+   ],
+   [
+    "Paused",
+    25983219.2,
+    0
+   ],
+   [
+    "Charging",
+    25985447.9,
+    74.7
+   ],
+   [
+    "Charging",
+    25986610.6,
+    74.8
+   ]
+  ],
+  "label": 0,
+  "kind": "pause",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P009",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27742294.3,
+    22.5
+   ],
+   [
+    "Charging",
+    27742800.2,
+    43.6
+   ],
+   [
+    "Charging",
+    27743980.5,
+    74.2
+   ],
+   [
+    "Charging",
+    27745133.2,
+    74.1
+   ],
+   [
+    "Charging",
+    27746286.6,
+    74.2
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P009-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27742294.3,
+    22.5
+   ],
+   [
+    "Charging",
+    27742800.2,
+    43.6
+   ],
+   [
+    "Charging",
+    27743980.5,
+    0
+   ],
+   [
+    "Charging",
+    27745133.2,
+    74.1
+   ],
+   [
+    "Charging",
+    27746286.6,
+    74.2
+   ]
+  ],
+  "label": 0,
+  "kind": "recovery",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P006",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22149361.9,
+    22.7
+   ],
+   [
+    "Charging",
+    22149862.1,
+    42.9
+   ],
+   [
+    "Charging",
+    22150993.3,
+    82.7
+   ],
+   [
+    "Charging",
+    22152590.1,
+    107.7
+   ],
+   [
+    "Charging",
+    22154535.8,
+    107.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P006-S",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22149361.9,
+    22.7
+   ],
+   [
+    "Charging",
+    22149862.1,
+    42.9
+   ],
+   [
+    "Charging",
+    22150993.3,
+    82.7
+   ],
+   null,
+   [
+    "Charging",
+    22154535.8,
+    107.8
+   ]
+  ],
+  "label": 0,
+  "kind": "brief loss",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P077",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26431164.8,
+    29.1
+   ],
+   [
+    "Charging",
+    26431926.3,
+    71.2
+   ],
+   [
+    "Charging",
+    26433743.0,
+    125.3
+   ],
+   [
+    "Charging",
+    26435659.9,
+    125.6
+   ],
+   [
+    "Charging",
+    26437929.5,
+    125.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P077-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26431164.8,
+    29.1
+   ],
+   null,
+   [
+    "Charging",
+    26433743.0,
+    125.3
+   ],
+   [
+    "Charging",
+    26433743.0,
+    0
+   ],
+   [
+    "Charging",
+    26437929.5,
+    125.8
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P085",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19747954.7,
+    21.1
+   ],
+   [
+    "Charging",
+    19748465.6,
+    47.3
+   ],
+   [
+    "Charging",
+    19749713.7,
+    92.4
+   ],
+   [
+    "Charging",
+    19751486.4,
+    123.6
+   ],
+   [
+    "Charging",
+    19753719.0,
+    123.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P085-S",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19747954.7,
+    21.1
+   ],
+   [
+    "Charging",
+    19748465.6,
+    47.3
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    19753719.0,
+    123.7
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P098",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20944013.2,
+    19.2
+   ],
+   [
+    "Charging",
+    20944523.4,
+    43.4
+   ],
+   [
+    "Charging",
+    20945760.0,
+    94.8
+   ],
+   [
+    "Charging",
+    20947626.4,
+    134.7
+   ],
+   [
+    "Charging",
+    20949724.4,
+    135.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P098-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20944013.2,
+    19.2
+   ],
+   [
+    "Charging",
+    20944523.4,
+    43.4
+   ],
+   [
+    "Charging",
+    20945760.0,
+    94.8
+   ],
+   [
+    "Charging",
+    20945760.0,
+    134.7
+   ],
+   [
+    "Charging",
+    20945760.0,
+    135.0
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P093",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20652700.8,
+    20.9
+   ],
+   [
+    "Charging",
+    20653171.2,
+    39.6
+   ],
+   [
+    "Charging",
+    20654125.1,
+    62.0
+   ],
+   [
+    "Charging",
+    20655123.7,
+    62.0
+   ],
+   [
+    "Charging",
+    20656140.0,
+    62.0
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P093-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20652700.8,
+    20.9
+   ],
+   [
+    "Charging",
+    20653171.2,
+    39.6
+   ],
+   [
+    "Charging",
+    20654125.1,
+    0
+   ],
+   [
+    "Charging",
+    20655123.7,
+    0
+   ],
+   [
+    "Charging",
+    20656140.0,
+    62.0
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P053",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22517211.1,
+    26.6
+   ],
+   [
+    "Charging",
+    22517759.3,
+    46.9
+   ],
+   [
+    "Charging",
+    22519039.8,
+    94.7
+   ],
+   [
+    "Charging",
+    22520677.2,
+    107.9
+   ],
+   [
+    "Charging",
+    22522626.4,
+    107.9
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P053-S",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    22517211.1,
+    26.6
+   ],
+   [
+    "Charging",
+    22517759.3,
+    46.9
+   ],
+   [
+    "Charging",
+    22519039.8,
+    94.7
+   ],
+   [
+    "Charging",
+    22519039.8,
+    107.9
+   ],
+   [
+    "Charging",
+    22519039.8,
+    107.9
+   ]
+  ],
+  "label": 0,
+  "kind": "recovered freeze",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P101",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27491145.2,
+    22.9
+   ],
+   [
+    "Charging",
+    27491705.8,
+    46.9
+   ],
+   [
+    "Charging",
+    27492990.7,
+    98.3
+   ],
+   [
+    "Charging",
+    27494804.9,
+    118.3
+   ],
+   [
+    "Charging",
+    27496646.4,
+    118.4
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P101-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27491145.2,
+    22.9
+   ],
+   [
+    "Charging",
+    27491705.8,
+    46.9
+   ],
+   [
+    "Charging",
+    27492990.7,
+    98.3
+   ],
+   [
+    "Charging",
+    27494804.9,
+    118.3
+   ],
+   [
+    "Charging",
+    27496646.4,
+    118.4
+   ]
+  ],
+  "label": 1,
+  "kind": "late fault",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P087",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19987814.9,
+    20.8
+   ],
+   [
+    "Charging",
+    19988327.2,
+    51.1
+   ],
+   [
+    "Charging",
+    19989728.1,
+    98.9
+   ],
+   [
+    "Charging",
+    19991563.5,
+    128.7
+   ],
+   [
+    "Charging",
+    19993890.7,
+    129.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Remote"
+ },
+ {
+  "name": "P087-S",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    19987814.9,
+    20.8
+   ],
+   [
+    "Charging",
+    19988327.2,
+    51.1
+   ],
+   [
+    "Charging",
+    19989728.1,
+    98.9
+   ],
+   [
+    "Charging",
+    19989728.1,
+    128.7
+   ],
+   [
+    "Charging",
+    19989728.1,
+    129.1
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P103",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27566101.2,
+    22.7
+   ],
+   [
+    "Charging",
+    27566571.7,
+    42.9
+   ],
+   [
+    "Charging",
+    27567634.8,
+    78.8
+   ],
+   [
+    "Charging",
+    27569325.4,
+    118.9
+   ],
+   [
+    "Charging",
+    27571143.9,
+    119.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P103-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27566101.2,
+    22.7
+   ],
+   [
+    "Charging",
+    27566571.7,
+    42.9
+   ],
+   [
+    "Charging",
+    27567634.8,
+    0
+   ],
+   [
+    "Charging",
+    27569325.4,
+    0
+   ],
+   [
+    "Charging",
+    27571143.9,
+    119.1
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P024",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27991648.9,
+    34.5
+   ],
+   [
+    "Charging",
+    27992366.7,
+    54.8
+   ],
+   [
+    "Charging",
+    27993572.2,
+    102.5
+   ],
+   [
+    "Charging",
+    27995706.4,
+    118.1
+   ],
+   [
+    "Charging",
+    27997544.9,
+    118.3
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P024-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27991648.9,
+    34.5
+   ],
+   [
+    "Charging",
+    27992366.7,
+    54.8
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    27997544.9,
+    118.3
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P097",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20914290.4,
+    23.3
+   ],
+   [
+    "Charging",
+    20914803.3,
+    43.5
+   ],
+   [
+    "Charging",
+    20916033.5,
+    92.5
+   ],
+   [
+    "Charging",
+    20917921.6,
+    136.9
+   ],
+   [
+    "Charging",
+    20920396.6,
+    137.2
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P097-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20914290.4,
+    23.3
+   ],
+   null,
+   [
+    "Charging",
+    20916033.5,
+    92.5
+   ],
+   [
+    "Charging",
+    20916033.5,
+    0
+   ],
+   [
+    "Charging",
+    20920396.6,
+    137.2
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P037",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21269476.2,
+    19.7
+   ],
+   [
+    "Charging",
+    21270020.9,
+    55.5
+   ],
+   [
+    "Charging",
+    21271417.1,
+    99.3
+   ],
+   [
+    "Charging",
+    21273277.3,
+    126.3
+   ],
+   [
+    "Charging",
+    21275596.9,
+    126.7
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P037-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21269476.2,
+    19.7
+   ],
+   [
+    "Charging",
+    21270020.9,
+    55.5
+   ],
+   [
+    "Paused",
+    21270020.9,
+    0
+   ],
+   [
+    "Charging",
+    21273277.3,
+    126.3
+   ],
+   [
+    "Charging",
+    21275596.9,
+    126.7
+   ]
+  ],
+  "label": 0,
+  "kind": "pause",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P078",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26628085.2,
+    26.7
+   ],
+   [
+    "Charging",
+    26628682.9,
+    46.7
+   ],
+   [
+    "Charging",
+    26629785.2,
+    94.5
+   ],
+   [
+    "Charging",
+    26631828.8,
+    118.5
+   ],
+   [
+    "Charging",
+    26633673.0,
+    118.6
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P078-S",
+  "charger": "charger1",
+  "date": "2025-08-23",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26628085.2,
+    26.7
+   ],
+   [
+    "Charging",
+    26628682.9,
+    46.7
+   ],
+   [
+    "Charging",
+    26629785.2,
+    0
+   ],
+   [
+    "Charging",
+    26631828.8,
+    118.5
+   ],
+   [
+    "Charging",
+    26633673.0,
+    118.6
+   ]
+  ],
+  "label": 0,
+  "kind": "recovery",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P100",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27469845.0,
+    22.8
+   ],
+   [
+    "Charging",
+    27470405.9,
+    46.8
+   ],
+   [
+    "Charging",
+    27471669.6,
+    90.5
+   ],
+   [
+    "Charging",
+    27473343.7,
+    117.8
+   ],
+   [
+    "Charging",
+    27475472.8,
+    118.1
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P100-S",
+  "charger": "charger1",
+  "date": "2025-08-26",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    27469845.0,
+    22.8
+   ],
+   [
+    "Charging",
+    27470405.9,
+    46.8
+   ],
+   [
+    "Charging",
+    27471669.6,
+    90.5
+   ],
+   null,
+   [
+    "Charging",
+    27475472.8,
+    118.1
+   ]
+  ],
+  "label": 0,
+  "kind": "brief loss",
+  "outcome": "Simulated normal finish"
+ },
+ {
+  "name": "P051",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    23219816.9,
+    19.5
+   ],
+   [
+    "Charging",
+    23220348.7,
+    51.6
+   ],
+   [
+    "Charging",
+    23221788.8,
+    102.4
+   ],
+   [
+    "Charging",
+    23223385.5,
+    102.7
+   ],
+   [
+    "Charging",
+    23225240.8,
+    102.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P051-S",
+  "charger": "charger2",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    23219816.9,
+    19.5
+   ],
+   null,
+   [
+    "Charging",
+    23221788.8,
+    102.4
+   ],
+   [
+    "Charging",
+    23221788.8,
+    0
+   ],
+   [
+    "Charging",
+    23225240.8,
+    102.8
+   ]
+  ],
+  "label": 1,
+  "kind": "combined",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P082",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26949005.8,
+    22.8
+   ],
+   [
+    "Charging",
+    26949534.3,
+    46.8
+   ],
+   [
+    "Charging",
+    26950831.1,
+    98.6
+   ],
+   [
+    "Charging",
+    26952602.4,
+    117.2
+   ],
+   [
+    "Charging",
+    26954720.9,
+    117.4
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P082-S",
+  "charger": "charger1",
+  "date": "2025-08-24",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    26949005.8,
+    22.8
+   ],
+   [
+    "Charging",
+    26949534.3,
+    46.8
+   ],
+   null,
+   null,
+   [
+    "Charging",
+    26954720.9,
+    117.4
+   ]
+  ],
+  "label": 1,
+  "kind": "lost",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P054",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21528185.5,
+    19.3
+   ],
+   [
+    "Charging",
+    21528695.2,
+    47.4
+   ],
+   [
+    "Charging",
+    21530005.2,
+    96.0
+   ],
+   [
+    "Charging",
+    21531840.9,
+    122.3
+   ],
+   [
+    "Charging",
+    21533779.2,
+    122.5
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "EVDisconnected"
+ },
+ {
+  "name": "P054-S",
+  "charger": "charger1",
+  "date": "2025-08-27",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    21528185.5,
+    19.3
+   ],
+   [
+    "Charging",
+    21528695.2,
+    47.4
+   ],
+   [
+    "Charging",
+    21530005.2,
+    96.0
+   ],
+   [
+    "Charging",
+    21530005.2,
+    122.3
+   ],
+   [
+    "Charging",
+    21530005.2,
+    122.5
+   ]
+  ],
+  "label": 1,
+  "kind": "freeze",
+  "outcome": "Simulated unexpected stop at minute 6"
+ },
+ {
+  "name": "P089",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20207464.7,
+    20.9
+   ],
+   [
+    "Charging",
+    20207965.6,
+    43.7
+   ],
+   [
+    "Charging",
+    20209161.4,
+    90.6
+   ],
+   [
+    "Charging",
+    20210940.2,
+    127.5
+   ],
+   [
+    "Charging",
+    20213245.3,
+    127.8
+   ]
+  ],
+  "label": 0,
+  "kind": "public",
+  "outcome": "Local"
+ },
+ {
+  "name": "P089-S",
+  "charger": "charger1",
+  "date": "2025-08-25",
+  "split": "train",
+  "readings": [
+   [
+    "Charging",
+    20207464.7,
+    20.9
+   ],
+   [
+    "Charging",
+    20207965.6,
+    43.7
+   ],
+   [
+    "Charging",
+    20209161.4,
+    0
+   ],
+   [
+    "Charging",
+    20210940.2,
+    0
+   ],
+   [
+    "Charging",
+    20213245.3,
+    127.8
+   ]
+  ],
+  "label": 1,
+  "kind": "mismatch",
+  "outcome": "Simulated unexpected stop at minute 6"
+ }
+]
