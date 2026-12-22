@@ -1,3 +1,4 @@
+# Project team: Ahmad Ismail and Omar Beainy
 """Shared interface, fixed rules, portable inference and optional PyTorch MLP."""
 from abc import ABC, abstractmethod
 from math import exp

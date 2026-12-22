@@ -1,3 +1,4 @@
+# Project team: Ahmad Ismail and Omar Beainy
 """Run with python -m src.compare. Does not change the original checkpoint."""
 import json
 import random
@@ -6,6 +7,7 @@ from tempfile import TemporaryDirectory
 from time import perf_counter
 import torch
 from . import ROOT
+from .config import load_config
 from .dataset import tensors
 from .trainer import Trainer
 from .models import PortableMLP, RuleBasedModel
@@ -37,7 +39,8 @@ def rolling_examples():
                        label=SessionLabeler.simulated(kind), kind=kind)
 
 
-def fit(rows):
+def fit(rows, config=None):
+    config = config or load_config('sliding')
     start = perf_counter()
     train, valid = [[r for r in rows if r['split']==part] for part in ('train','validation')]
     X,y,*_ = tensors(train)
@@ -45,8 +48,8 @@ def fit(rows):
     mean, std = X.mean(0), X.std(0).clamp_min(1e-6)
     candidates = []
     with TemporaryDirectory() as folder:
-        for seed in [1,2,3]:
-            trainer = Trainer()
+        for seed in config['seeds']:
+            trainer = Trainer(config)
             model, rank, epoch = trainer.fit(seed,(X-mean)/std,y,(V-mean)/std,v,
                                                mean,std,Path(folder))
             candidates.append((rank, seed, epoch, model.export(mean,std), trainer.history))
@@ -69,15 +72,21 @@ def evaluate(model, rows):
                 f1=2*hits/(failures+warnings) if failures+warnings else 0.0)
 
 
-def run():
+def run(config=None, output=None):
+    config = config or load_config('sliding')
+    output = output or ROOT/'checkpoints'
     torch.set_num_threads(1)
     original=json.loads((ROOT/'data/synthetic/experiment.json').read_text())
     rolling=list(rolling_examples())
     # Warm up optimizer and runtime before timing both 3-seed fits.
     torch.optim.Adam([torch.nn.Parameter(torch.ones(1))])
-    old=fit(original)
-    assert old['weights']==json.loads((ROOT/'checkpoints/demo.json').read_text())['weights']
-    new=fit(rolling)
+    baseline = load_config('original')
+    old=fit(original, baseline)
+    if output != ROOT/'checkpoints':
+        (output/'original-config.json').write_text(json.dumps(baseline, indent=2))
+    elif old['weights'] != json.loads((ROOT/'checkpoints/demo.json').read_text())['weights']:
+        raise ValueError('Original weights changed. Run python3 main.py train before comparing.')
+    new=fit(rolling, config)
     stats=[]
     for name,pkg,model in [('Basic rules',None,RuleBasedModel()),
                            ('Enhanced rules',None,RuleBasedModel(True)),
@@ -92,7 +101,7 @@ def run():
             row['ms']=round((perf_counter()-start)/10,4)
         print(row,flush=True)
         stats.append(row)
-    (ROOT/'checkpoints/sliding.json').write_text(json.dumps(
+    (output/'sliding.json').write_text(json.dumps(
         dict(weights=new['weights'],stats=stats),indent=2))
 
 

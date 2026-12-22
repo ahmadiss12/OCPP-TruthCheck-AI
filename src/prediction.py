@@ -1,3 +1,4 @@
+# Project team: Ahmad Ismail and Omar Beainy
 """The same scoring path serves both the classroom and private replay."""
 import json
 from . import ROOT

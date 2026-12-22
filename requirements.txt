@@ -1,1 +1,4 @@
-torch>=2.3,<3
+# OCPP TruthCheck AI | Ahmad Ismail and Omar Beainy
+# Direct dependencies for training and testing. Use Python 3.12.
+torch==2.16.0
+pytest==9.2.0

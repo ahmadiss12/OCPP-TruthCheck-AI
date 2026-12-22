@@ -1,9 +1,11 @@
+# Project team: Ahmad Ismail and Omar Beainy
 """Training is explicit. Importing the dashboard never retrains the model."""
 import json
 import torch
 from torch import nn
 from torch.utils.data import DataLoader
 from . import ROOT
+from .config import load_config
 from .dataset import SessionDataset, tensors
 from .entities import ChargingSession
 from .features import FEATURES, features
@@ -12,16 +14,19 @@ from .evaluator import Evaluator
 
 
 class Trainer:
+    def __init__(self, config=None):
+        self.config = config or load_config('original')
+
     def fit(self, seed, X, y, valid, vlabels, mean, std, directory=None):
         torch.manual_seed(seed)
         model = MLP()
-        loader = DataLoader(SessionDataset(X, y), batch_size=32, shuffle=True)
+        loader = DataLoader(SessionDataset(X, y), batch_size=self.config['batch_size'], shuffle=True)
         loss_fn = nn.BCEWithLogitsLoss(pos_weight=(1-y).sum()/y.sum())
-        opt = torch.optim.Adam(model.parameters(), lr=.025)
+        opt = torch.optim.Adam(model.parameters(), lr=self.config['learning_rate'])
         path = (directory or ROOT/'checkpoints') / f'seed{seed}.pt'
         best = (-1, float('-inf'))
         self.history = []
-        for epoch in range(1, 16):
+        for epoch in range(1, self.config['epochs'] + 1):
             model.train()
             for xbatch, ybatch in loader:
                 opt.zero_grad()
@@ -44,7 +49,9 @@ class Trainer:
         return model, best, checkpoint['epoch']
 
 
-def experiment():
+def experiment(config=None, output=None):
+    config = config or load_config('original')
+    output = output or ROOT/'checkpoints'
     torch.set_num_threads(1)
     rows = json.loads((ROOT/'data/synthetic/experiment.json').read_text())
     splits = [[r for r in rows if r['split'] == s] for s in ('train', 'validation', 'test')]
@@ -60,8 +67,8 @@ def experiment():
         results.append(dict(method=name, seed=None, features=FEATURES[:4 if enabled else 2],
                             **evaluator.evaluate(RuleBasedModel(enabled), T.tolist(), t, splits[2])))
     candidates = []
-    for seed in [1, 2, 3]:
-        model, rank, epoch = Trainer().fit(seed, norm(X), y, norm(V), v, mean, std)
+    for seed in config['seeds']:
+        model, rank, epoch = Trainer(config).fit(seed, norm(X), y, norm(V), v, mean, std, output)
         candidates.append((rank, seed, model))
         results.append(dict(method='MLP', seed=seed, features=FEATURES, epoch=epoch, val_f1=rank[0],
                             **evaluator.evaluate(model, norm(T), t, splits[2])))
@@ -73,7 +80,7 @@ def experiment():
         assert torch.allclose(torch.tensor(portable.scores(raw)),
                               chosen.scores(norm(tensors(part)[0])), atol=1e-5)
     package = dict(weights=weights, seed=seed, engine='PyTorch', results=results)
-    (ROOT/'checkpoints/demo.json').write_text(json.dumps(package, indent=2))
+    (output/'demo.json').write_text(json.dumps(package, indent=2))
     print('Selected by validation:', seed)
     for r in results:
         print(r['method'], r['seed'], round(r['f1'], 4), r['false_alarms'])

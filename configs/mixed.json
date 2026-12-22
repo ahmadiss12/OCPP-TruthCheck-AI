@@ -1,0 +1,7 @@
+{
+  "experiment": "mixed",
+  "epochs": 15,
+  "batch_size": 32,
+  "learning_rate": 0.025,
+  "seeds": [1, 2, 3]
+}
